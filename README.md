@@ -97,9 +97,7 @@ I enjoy learning, experimenting and turning ideas into working projects.
 
 ## 🐍 Contribution Activity
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shillxzy/shillxzy/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="баннер"/>
 
 <p align="center">
   <i>Thanks for visiting my profile!</i>
